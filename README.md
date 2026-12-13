@@ -67,6 +67,18 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
   <a href="https://github.com/SujanTheMagician/Expense-Tracker"><img src="assets/project-expense-tracker.svg" width="380" alt="Expense Tracker" /></a>
 </p>
 
+## Latest Projects
+
+<!-- Auto-updated by .github/workflows/update-readme.yml: my most recently updated public repos. -->
+<!-- LATEST_PROJECTS:START -->
+<p align="center">
+  <a href="https://github.com/SujanTheMagician/Jarvis-Assistant"><img src="assets/auto/latest-1.svg" width="380" alt="Jarvis-Assistant" /></a>
+  <a href="https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project"><img src="assets/auto/latest-2.svg" width="380" alt="MPA-Cuisine-Wonders-Project" /></a>
+  <a href="https://github.com/SujanTheMagician/Ace"><img src="assets/auto/latest-3.svg" width="380" alt="Ace" /></a>
+  <a href="https://github.com/SujanTheMagician/Experience-Ledger"><img src="assets/auto/latest-4.svg" width="380" alt="Experience-Ledger" /></a>
+</p>
+<!-- LATEST_PROJECTS:END -->
+
 ## GitHub Activity
 
 <p align="center">
@@ -77,6 +89,38 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <p align="center">
   <img src="https://raw.githubusercontent.com/SujanTheMagician/SujanTheMagician/output/snake.svg" width="100%" alt="Contribution graph being eaten by a snake" />
 </p>
+
+### Recent Pull Requests
+
+<!-- RECENT_PRS:START -->
+| | Pull request | Repository | Opened |
+|---|---|---|---|
+| 🟣 Merged | [Rebuild the site: working menu, takeaway cart, table booking, a11y](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) | [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) | 06 Dec 2026 |
+| 🟣 Merged | [fix: proxy API through Netlify so ISPs blocking onrender.com can log …](https://github.com/SujanTheMagician/Experience-Ledger/pull/5) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 20 Nov 2026 |
+| 🟣 Merged | [fix: harden access control, close the review loop, and remove fake UI](https://github.com/SujanTheMagician/Experience-Ledger/pull/4) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 19 Nov 2026 |
+| 🟣 Merged | [fix: harden access control, close the review loop, and remove fake UI](https://github.com/kalviumcommunity/Sujan_Capstone_ExperienceLedger/pull/29) | [kalviumcommunity/Sujan_Capstone_ExperienceLedger](https://github.com/kalviumcommunity/Sujan_Capstone_ExperienceLedger) | 19 Nov 2026 |
+| 🟣 Merged | [Deploy to Netlify automatically from GitHub Actions](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/28) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
+| 🟣 Merged | [Fix layout bugs found in browser testing and make AI insights reliable](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/27) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
+| 🟣 Merged | [Deploy frontend and API together on Netlify](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/26) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
+| 🟣 Merged | [Add sign-up page and final project documentation](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/25) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
+<!-- RECENT_PRS:END -->
+
+### Recent Activity
+
+<!-- RECENT_ACTIVITY:START -->
+1. ⬆️ Pushed 1 commit to [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
+2. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
+3. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
+4. ⬆️ Pushed 1 commit to [SujanTheMagician/Ace](https://github.com/SujanTheMagician/Ace) · <sub>26 Nov 2026</sub>
+5. ⬆️ Pushed 1 commit to [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>25 Nov 2026</sub>
+6. ⬆️ Pushed 1 commit to [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) · <sub>20 Nov 2026</sub>
+7. ⬆️ Pushed 1 commit to [kalviumcommunity/Sujan_Capstone_ExperienceLedger](https://github.com/kalviumcommunity/Sujan_Capstone_ExperienceLedger) · <sub>19 Nov 2026</sub>
+8. ⭐ Starred [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) · <sub>20 Nov 2026</sub>
+<!-- RECENT_ACTIVITY:END -->
+
+<!-- LAST_UPDATED:START -->
+<p align="right"><sub>🤖 Auto-updated 13 Dec 2026, 20:59 UTC</sub></p>
+<!-- LAST_UPDATED:END -->
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SujanTheMagician/SujanTheMagician/main/assets/footer-mobile.svg" />
