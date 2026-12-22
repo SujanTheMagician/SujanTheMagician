@@ -95,6 +95,7 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <!-- RECENT_PRS:START -->
 | | Pull request | Repository | Opened |
 |---|---|---|---|
+| 🟢 Open | [vfs: fix data race when renaming a directory with files in use](https://github.com/rclone/rclone/pull/10708) | [rclone/rclone](https://github.com/rclone/rclone) | 22 Dec 2026 |
 | 🟣 Merged | [Rebuild the site: working menu, takeaway cart, table booking, a11y](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) | [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) | 06 Dec 2026 |
 | 🟣 Merged | [fix: proxy API through Netlify so ISPs blocking onrender.com can log …](https://github.com/SujanTheMagician/Experience-Ledger/pull/5) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 20 Nov 2026 |
 | 🟣 Merged | [fix: harden access control, close the review loop, and remove fake UI](https://github.com/SujanTheMagician/Experience-Ledger/pull/4) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 19 Nov 2026 |
@@ -102,22 +103,22 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 | 🟣 Merged | [Deploy to Netlify automatically from GitHub Actions](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/28) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
 | 🟣 Merged | [Fix layout bugs found in browser testing and make AI insights reliable](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/27) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
 | 🟣 Merged | [Deploy frontend and API together on Netlify](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/26) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
-| 🟣 Merged | [Add sign-up page and final project documentation](https://github.com/kalviumcommunity/S92_Manish_capstone_project/pull/25) | [kalviumcommunity/S92_Manish_capstone_project](https://github.com/kalviumcommunity/S92_Manish_capstone_project) | 27 Oct 2026 |
 <!-- RECENT_PRS:END -->
 
 ### Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-1. ⬆️ Pushed 1 commit to [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>13 Dec 2026</sub>
-2. ⬆️ Pushed 1 commit to [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
-3. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
-4. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
-5. ⬆️ Pushed 1 commit to [SujanTheMagician/Ace](https://github.com/SujanTheMagician/Ace) · <sub>26 Nov 2026</sub>
-6. ⬆️ Pushed 1 commit to [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) · <sub>20 Nov 2026</sub>
+1. 🔀 Opened PR [#10708](https://github.com/rclone/rclone/pull/10708) in [rclone/rclone](https://github.com/rclone/rclone) · <sub>22 Dec 2026</sub>
+2. 🍴 Forked [rclone/rclone](https://github.com/rclone/rclone) · <sub>22 Dec 2026</sub>
+3. ⬆️ Pushed 1 commit to [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>13 Dec 2026</sub>
+4. ⬆️ Pushed 1 commit to [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
+5. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
+6. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
+7. ⬆️ Pushed 1 commit to [SujanTheMagician/Ace](https://github.com/SujanTheMagician/Ace) · <sub>26 Nov 2026</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 <!-- LAST_UPDATED:START -->
-<p align="right"><sub>🤖 Auto-updated 21 Dec 2026, 15:18 UTC</sub></p>
+<p align="right"><sub>🤖 Auto-updated 22 Dec 2026, 23:06 UTC</sub></p>
 <!-- LAST_UPDATED:END -->
 
 <picture>
