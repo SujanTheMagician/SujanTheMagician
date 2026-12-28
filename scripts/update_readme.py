@@ -226,8 +226,13 @@ def describe_event(e: dict) -> str | None:
 
 def recent_activity() -> str:
     events = api(f"/users/{USER}/events/public", {"per_page": 60})
+    # Old events can outlive a repo being made private, so drop my own repos that are no longer public.
+    my_public = {r["full_name"].lower() for r in api(f"/users/{USER}/repos", {"per_page": 100, "type": "owner"}) if not r["private"]}
     lines, seen = [], set()
     for e in events:
+        repo = e["repo"]["name"].lower()
+        if repo.startswith(f"{USER.lower()}/") and repo not in my_public:
+            continue
         text = describe_event(e)
         if not text:
             continue
@@ -244,6 +249,45 @@ def recent_activity() -> str:
 def stamp() -> str:
     now = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
     return f'<p align="right"><sub>🤖 Auto-updated {now}</sub></p>'
+
+
+# --------------------------------------------------------------------------- stats card
+
+def contributions_last_year() -> int:
+    query = "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions}}}}"
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query, "variables": {"u": USER}}).encode(),
+        headers={"Authorization": f"Bearer {TOKEN}", "User-Agent": "profile-readme-updater"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = json.load(r)
+    return data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+
+
+def write_stats_card() -> None:
+    """Draws the stats card here, so the profile does not depend on a third-party image server."""
+    merged = api("/search/issues", {"q": f"author:{USER} type:pr is:public is:merged", "per_page": 1})["total_count"]
+    rows = [
+        ("Contributions (last year)", contributions_last_year()),
+        ("Merged public PRs", merged),
+        ("Public repositories", api(f"/users/{USER}")["public_repos"]),
+    ]
+    body = "".join(
+        f'<text x="24" y="{88 + i * 36}" font-size="15" fill="{MUTED}">{esc(label)}</text>'
+        f'<text x="386" y="{88 + i * 36}" text-anchor="end" font-size="19" font-weight="700" fill="{TEXT}">{value:,}</text>'
+        for i, (label, value) in enumerate(rows)
+    )
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="410" height="195" viewBox="0 0 410 195" role="img" aria-label="GitHub stats">
+  <rect x=".5" y=".5" width="409" height="194" rx="14" fill="{BG}" stroke="{BORDER}"/>
+  <g font-family="{SANS}">
+    <text x="24" y="42" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{GOLD}">GITHUB STATS</text>
+    {body}
+  </g>
+</svg>
+"""
+    CARD_DIR.mkdir(parents=True, exist_ok=True)
+    (CARD_DIR / "stats.svg").write_text(svg, encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- main
@@ -272,6 +316,10 @@ def main() -> int:
             continue
         changed |= new != text
         text = new
+    try:
+        write_stats_card()
+    except Exception as exc:  # keep the old card if the API fails
+        print(f"warning: stats card not updated: {exc}", file=sys.stderr)
     # Only touch the timestamp when something real changed, so commits stay meaningful.
     if changed:
         text = replace_section(text, "LAST_UPDATED", stamp())

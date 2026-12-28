@@ -74,15 +74,15 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <p align="center">
   <a href="https://github.com/SujanTheMagician/Jarvis-Assistant"><img src="assets/auto/latest-1.svg" width="380" alt="Jarvis-Assistant" /></a>
   <a href="https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project"><img src="assets/auto/latest-2.svg" width="380" alt="MPA-Cuisine-Wonders-Project" /></a>
-  <a href="https://github.com/SujanTheMagician/Ace"><img src="assets/auto/latest-3.svg" width="380" alt="Ace" /></a>
-  <a href="https://github.com/SujanTheMagician/Experience-Ledger"><img src="assets/auto/latest-4.svg" width="380" alt="Experience-Ledger" /></a>
+  <a href="https://github.com/SujanTheMagician/Experience-Ledger"><img src="assets/auto/latest-3.svg" width="380" alt="Experience-Ledger" /></a>
+  <a href="https://github.com/SujanTheMagician/Expense-Tracker"><img src="assets/auto/latest-4.svg" width="380" alt="Expense-Tracker" /></a>
 </p>
 <!-- LATEST_PROJECTS:END -->
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SujanTheMagician&show_icons=true&card_width=410&bg_color=10141B&title_color=E8ECF2&icon_color=C8A032&text_color=8B94A3&border_color=232A36&border_radius=14" width="380" alt="GitHub stats" />
+  <img src="assets/auto/stats.svg" width="380" alt="GitHub stats: public repositories, contributions in the last year, and merged public pull requests" />
   <img src="https://streak-stats.demolab.com?user=SujanTheMagician&card_width=410&background=10141B&border=232A36&ring=C8A032&fire=64B4FF&currStreakNum=E8ECF2&sideNums=E8ECF2&currStreakLabel=C8A032&sideLabels=8B94A3&dates=5C6573&stroke=232A36&border_radius=14" width="380" alt="GitHub streak" />
 </p>
 
@@ -114,11 +114,10 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 4. ⬆️ Pushed 1 commit to [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
 5. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
 6. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>06 Dec 2026</sub>
-7. ⬆️ Pushed 1 commit to [SujanTheMagician/Ace](https://github.com/SujanTheMagician/Ace) · <sub>26 Nov 2026</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 <!-- LAST_UPDATED:START -->
-<p align="right"><sub>🤖 Auto-updated 22 Dec 2026, 23:06 UTC</sub></p>
+<p align="right"><sub>🤖 Auto-updated 28 Dec 2026, 16:39 UTC</sub></p>
 <!-- LAST_UPDATED:END -->
 
 <picture>
