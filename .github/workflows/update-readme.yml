@@ -1,11 +1,11 @@
 name: Update profile README
 
 # Keeps "Latest Projects", "Recent Pull Requests" and "Recent Activity" current.
-# Runs every 6 hours, on every push, and on demand (Actions tab -> Run workflow).
+# Runs every 2 hours, on every push, and on demand (Actions tab -> Run workflow).
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
