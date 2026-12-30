@@ -95,12 +95,12 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 ### Recent Pull Requests
 
 <!-- RECENT_PRS:START -->
-<p align="center"><sub><b>🟢 2 Open</b> &nbsp;·&nbsp; <b>🟣 28 Merged</b> (recent 30) &nbsp;·&nbsp; <b>🌐 2 External Repos</b> &nbsp;·&nbsp; Ordered: Open → Merged (newest first)</sub></p>
+<p align="center"><sub><b>🟢 1 Open</b> &nbsp;·&nbsp; <b>🟣 29 Merged</b> (recent 30) &nbsp;·&nbsp; <b>🌐 2 External Repos</b> &nbsp;·&nbsp; Ordered: Open → Merged (newest first)</sub></p>
 
 | Status | Pull Request | Repository | Date |
 |:---:|---|---|:---:|
 | 🟢 Open | [vfs: fix data race when renaming a directory with files in use](https://github.com/rclone/rclone/pull/10708) | [rclone/rclone](https://github.com/rclone/rclone) `OSS` | 22 Dec 2026 |
-| 🟢 Open | [chore: add MIT license and CI workflow](https://github.com/SujanTheMagician/Finance-dashboard/pull/1) | [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) | 30 Dec 2026 |
+| 🟣 Merged | [chore: add MIT license and CI workflow](https://github.com/SujanTheMagician/Finance-dashboard/pull/1) | [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) | 30 Dec 2026 |
 | 🟣 Merged | [feat: dynamic PR ordering, 2x2 project grid, and live stats card](https://github.com/SujanTheMagician/SujanTheMagician/pull/3) | [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) | 30 Dec 2026 |
 | 🟣 Merged | [chore: add MIT license and CI workflow](https://github.com/SujanTheMagician/StudyHub/pull/13) | [SujanTheMagician/StudyHub](https://github.com/SujanTheMagician/StudyHub) | 30 Dec 2026 |
 | 🟣 Merged | [chore: add MIT license](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/2) | [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) | 30 Dec 2026 |
@@ -116,18 +116,18 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 ### Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-1. 🔀 Merged PR [#3](https://github.com/SujanTheMagician/SujanTheMagician/pull/3) in [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>30 Dec 2026</sub>
-2. 🔀 Opened PR [#3](https://github.com/SujanTheMagician/SujanTheMagician/pull/3) in [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>30 Dec 2026</sub>
-3. 🔀 Merged PR [#13](https://github.com/SujanTheMagician/StudyHub/pull/13) in [SujanTheMagician/StudyHub](https://github.com/SujanTheMagician/StudyHub) · <sub>30 Dec 2026</sub>
-4. 🔀 Merged PR [#2](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/2) in [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>30 Dec 2026</sub>
-5. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/Squad92-Website/pull/1) in [SujanTheMagician/Squad92-Website](https://github.com/SujanTheMagician/Squad92-Website) · <sub>30 Dec 2026</sub>
-6. 🔀 Merged PR [#2](https://github.com/SujanTheMagician/ProjectAI/pull/2) in [SujanTheMagician/ProjectAI](https://github.com/SujanTheMagician/ProjectAI) · <sub>30 Dec 2026</sub>
-7. 🔀 Merged PR [#2](https://github.com/SujanTheMagician/Expense-Tracker/pull/2) in [SujanTheMagician/Expense-Tracker](https://github.com/SujanTheMagician/Expense-Tracker) · <sub>30 Dec 2026</sub>
-8. 🔀 Merged PR [#7](https://github.com/SujanTheMagician/Experience-Ledger/pull/7) in [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) · <sub>30 Dec 2026</sub>
+1. ⬆️ Pushed 1 commit to [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) · <sub>30 Dec 2026</sub>
+2. ⬆️ Pushed 1 commit to [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>30 Dec 2026</sub>
+3. ⬆️ Pushed 1 commit to [SujanTheMagician/Resume-Builder](https://github.com/SujanTheMagician/Resume-Builder) · <sub>30 Dec 2026</sub>
+4. ⬆️ Pushed 1 commit to [SujanTheMagician/codeviva](https://github.com/SujanTheMagician/codeviva) · <sub>30 Dec 2026</sub>
+5. ⬆️ Pushed 1 commit to [SujanTheMagician/Sujan-Anandh-Portfolio-v2](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2) · <sub>30 Dec 2026</sub>
+6. ⬆️ Pushed 1 commit to [SujanTheMagician/StudyHub](https://github.com/SujanTheMagician/StudyHub) · <sub>30 Dec 2026</sub>
+7. ⬆️ Pushed 1 commit to [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) · <sub>30 Dec 2026</sub>
+8. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/Finance-dashboard/pull/1) in [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) · <sub>30 Dec 2026</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 <!-- LAST_UPDATED:START -->
-<p align="right"><sub>🤖 Auto-updated 30 Dec 2026, 07:09 UTC · Refreshes every 2 hours</sub></p>
+<p align="right"><sub>🤖 Auto-updated 30 Dec 2026, 16:05 UTC · Refreshes every 2 hours</sub></p>
 <!-- LAST_UPDATED:END -->
 
 <picture>
