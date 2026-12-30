@@ -26,12 +26,14 @@ README = ROOT / "README.md"
 CARD_DIR = ROOT / "assets" / "auto"
 
 LATEST_COUNT = 4
-PR_COUNT = 8
+PR_COUNT = 12
 ACTIVITY_COUNT = 8
 # Repos that never appear in "Latest projects".
 SKIP_REPOS = {USER.lower()}
 
 GOLD = "#C8A032"
+BLUE = "#64B4FF"
+GREEN = "#34D399"
 BG = "#10141B"
 BORDER = "#232A36"
 TEXT = "#E8ECF2"
@@ -95,9 +97,12 @@ def card_svg(index: int, repo: dict, chips: list[str]) -> str:
     desc = re.sub(r"\s+", " ", desc)
     lines = wrap(desc, 47, 2)
     stars = repo.get("stargazers_count", 0)
+    forks = repo.get("forks_count", 0)
     label = f"{index:02d} · UPDATED {nice_date(repo['pushed_at']).upper()}"
     if stars:
         label += f" · ★ {stars}"
+    if forks:
+        label += f" · ⑂ {forks}"
 
     chip_svg, x = [], 24
     for chip in chips[:4]:
@@ -132,7 +137,7 @@ def card_svg(index: int, repo: dict, chips: list[str]) -> str:
       <rect class="sw" width="410" height="3" fill="url(#sh)"/>
     </g>
     <g font-family="{SANS}">
-      <text x="24" y="40" font-family="{MONO}" font-size="11" letter-spacing="2" fill="{GOLD}">{esc(label)}</text>
+      <text x="24" y="40" font-family="{MONO}" font-size="11" letter-spacing="1.6" fill="{GOLD}">{esc(label)}</text>
       <text x="386" y="42" text-anchor="end" font-size="18" fill="{MUTED}">↗</text>
       <text x="24" y="78" font-size="23" font-weight="700" fill="{TEXT}">{esc(name[:30])}</text>
       {desc_svg}
@@ -165,27 +170,80 @@ def latest_projects() -> str:
         cells.append(
             f'  <a href="{r["html_url"]}"><img src="assets/auto/latest-{i}.svg" width="380" alt="{esc(r["name"])}" /></a>'
         )
-    return '<p align="center">\n' + "\n".join(cells) + "\n</p>"
+    # Render as a crisp 2x2 aligned grid
+    rows = []
+    for i in range(0, len(cells), 2):
+        rows.append("<p align=\"center\">\n" + "\n".join(cells[i : i + 2]) + "\n</p>")
+    return "\n".join(rows)
 
 
 def recent_prs() -> str:
     # "is:public" matters: with a personal token the search would also return PRs from private
     # (e.g. company) repositories, and their titles must never be published on a public profile.
-    data = api("/search/issues", {"q": f"author:{USER} type:pr is:public", "sort": "created", "order": "desc", "per_page": PR_COUNT})
-    items = data.get("items", [])
+    data = api("/search/issues", {"q": f"author:{USER} type:pr is:public", "sort": "updated", "order": "desc", "per_page": 30})
+    items = [pr for pr in data.get("items", []) if not pr.get("repository", {}).get("private")]
     if not items:
         return "_No public pull requests yet._"
-    rows = ["| | Pull request | Repository | Opened |", "|---|---|---|---|"]
-    for pr in items:
+
+    # Sort properly: Open PRs first (external OSS first, then newest),
+    # then Merged PRs (by merged_at desc), then Closed PRs (by closed_at desc).
+    def pr_sort_key(pr: dict):
+        repo_owner = pr["repository_url"].split("/repos/")[1].split("/")[0].lower()
+        is_external = 0 if repo_owner != USER.lower() else 1
+        pr_meta = pr.get("pull_request") or {}
+        if pr["state"] == "open":
+            ts = parse_time(pr["updated_at"]).timestamp()
+            return (0, is_external, -ts)
+        if pr_meta.get("merged_at"):
+            ts = parse_time(pr_meta["merged_at"]).timestamp()
+            return (1, is_external, -ts)
+        ts = parse_time(pr.get("closed_at") or pr["updated_at"]).timestamp()
+        return (2, is_external, -ts)
+
+    ordered = sorted(items, key=pr_sort_key)[:PR_COUNT]
+    open_count = sum(1 for pr in items if pr["state"] == "open")
+    merged_count = sum(1 for pr in items if (pr.get("pull_request") or {}).get("merged_at"))
+    external_repos = len({
+        pr["repository_url"].split("/repos/")[1]
+        for pr in items
+        if pr["repository_url"].split("/repos/")[1].split("/")[0].lower() != USER.lower()
+    })
+
+    summary = (
+        f'<p align="center">'
+        f'<sub><b>🟢 {open_count} Open</b> &nbsp;·&nbsp; '
+        f'<b>🟣 {merged_count} Merged</b> (recent {len(items)}) &nbsp;·&nbsp; '
+        f'<b>🌐 {external_repos} External Repo{"s" if external_repos != 1 else ""}</b> &nbsp;·&nbsp; '
+        f'Ordered: Open → Merged (newest first)</sub>'
+        f'</p>'
+    )
+    rows = [
+        summary,
+        "",
+        "| Status | Pull Request | Repository | Date |",
+        "|:---:|---|---|:---:|",
+    ]
+    for pr in ordered:
         repo = pr["repository_url"].split("/repos/")[1]
-        if pr.get("repository", {}).get("private"):
-            continue
-        merged = (pr.get("pull_request") or {}).get("merged_at")
-        state = "🟣 Merged" if merged else ("🟢 Open" if pr["state"] == "open" else "🔴 Closed")
+        repo_owner = repo.split("/")[0].lower()
+        badge = " `OSS`" if repo_owner != USER.lower() else ""
+        pr_meta = pr.get("pull_request") or {}
+        merged_at = pr_meta.get("merged_at")
+        if merged_at:
+            state = "🟣 Merged"
+            date_str = nice_date(merged_at)
+        elif pr["state"] == "open":
+            state = "🟢 Open"
+            date_str = nice_date(pr["created_at"])
+        else:
+            state = "🔴 Closed"
+            date_str = nice_date(pr.get("closed_at") or pr["updated_at"])
         title = pr["title"].replace("|", "\\|")
-        if len(title) > 70:
-            title = title[:69] + "…"
-        rows.append(f"| {state} | [{title}]({pr['html_url']}) | [{repo}](https://github.com/{repo}) | {nice_date(pr['created_at'])} |")
+        if len(title) > 68:
+            title = title[:67] + "…"
+        rows.append(
+            f"| {state} | [{title}]({pr['html_url']}) | [{repo}](https://github.com/{repo}){badge} | {date_str} |"
+        )
     return "\n".join(rows)
 
 
@@ -248,7 +306,7 @@ def recent_activity() -> str:
 
 def stamp() -> str:
     now = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
-    return f'<p align="right"><sub>🤖 Auto-updated {now}</sub></p>'
+    return f'<p align="right"><sub>🤖 Auto-updated {now} · Refreshes every 2 hours</sub></p>'
 
 
 # --------------------------------------------------------------------------- stats card
@@ -268,20 +326,30 @@ def contributions_last_year() -> int:
 def write_stats_card() -> None:
     """Draws the stats card here, so the profile does not depend on a third-party image server."""
     merged = api("/search/issues", {"q": f"author:{USER} type:pr is:public is:merged", "per_page": 1})["total_count"]
+    open_prs = api("/search/issues", {"q": f"author:{USER} type:pr is:public is:open", "per_page": 1})["total_count"]
+    public_repos = api(f"/users/{USER}")["public_repos"]
     rows = [
-        ("Contributions (last year)", contributions_last_year()),
-        ("Merged public PRs", merged),
-        ("Public repositories", api(f"/users/{USER}")["public_repos"]),
+        ("Contributions (last year)", contributions_last_year(), TEXT),
+        ("Merged public PRs", merged, "#A78BFA"),
+        ("Open public PRs", open_prs, GREEN),
+        ("Public repositories", public_repos, BLUE),
     ]
     body = "".join(
-        f'<text x="24" y="{88 + i * 36}" font-size="15" fill="{MUTED}">{esc(label)}</text>'
-        f'<text x="386" y="{88 + i * 36}" text-anchor="end" font-size="19" font-weight="700" fill="{TEXT}">{value:,}</text>'
-        for i, (label, value) in enumerate(rows)
+        f'<text x="24" y="{78 + i * 28}" font-size="14" fill="{MUTED}">{esc(label)}</text>'
+        f'<text x="386" y="{78 + i * 28}" text-anchor="end" font-size="17" font-weight="700" fill="{color}">{value:,}</text>'
+        for i, (label, value, color) in enumerate(rows)
     )
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="410" height="195" viewBox="0 0 410 195" role="img" aria-label="GitHub stats">
+  <defs>
+    <clipPath id="sc"><rect width="410" height="195" rx="14"/></clipPath>
+    <linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="{GOLD}"/><stop offset="1" stop-color="{BLUE}"/></linearGradient>
+  </defs>
   <rect x=".5" y=".5" width="409" height="194" rx="14" fill="{BG}" stroke="{BORDER}"/>
+  <g clip-path="url(#sc)">
+    <rect width="410" height="3" fill="url(#sg)"/>
+  </g>
   <g font-family="{SANS}">
-    <text x="24" y="42" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{GOLD}">GITHUB STATS</text>
+    <text x="24" y="42" font-family="{MONO}" font-size="11" letter-spacing="2" fill="{GOLD}">GITHUB STATS · LIVE</text>
     {body}
   </g>
 </svg>
