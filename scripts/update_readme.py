@@ -196,9 +196,9 @@ def recent_prs() -> str:
             return (0, is_external, -ts)
         if pr_meta.get("merged_at"):
             ts = parse_time(pr_meta["merged_at"]).timestamp()
-            return (1, is_external, -ts)
+            return (1, -ts)
         ts = parse_time(pr.get("closed_at") or pr["updated_at"]).timestamp()
-        return (2, is_external, -ts)
+        return (2, -ts)
 
     ordered = sorted(items, key=pr_sort_key)[:PR_COUNT]
     open_count = sum(1 for pr in items if pr["state"] == "open")
