@@ -73,8 +73,8 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <!-- LATEST_PROJECTS:START -->
 <p align="center">
   <a href="https://github.com/SujanTheMagician/codeviva"><img src="assets/auto/latest-1.svg" width="380" alt="codeviva" /></a>
-  <a href="https://github.com/SujanTheMagician/Experience-Ledger"><img src="assets/auto/latest-2.svg" width="380" alt="Experience-Ledger" /></a>
-  <a href="https://github.com/SujanTheMagician/Expense-Tracker"><img src="assets/auto/latest-3.svg" width="380" alt="Expense-Tracker" /></a>
+  <a href="https://github.com/SujanTheMagician/Resume-Builder"><img src="assets/auto/latest-2.svg" width="380" alt="Resume-Builder" /></a>
+  <a href="https://github.com/SujanTheMagician/Finance-dashboard"><img src="assets/auto/latest-3.svg" width="380" alt="Finance-dashboard" /></a>
   <a href="https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2"><img src="assets/auto/latest-4.svg" width="380" alt="Sujan-Anandh-Portfolio-v2" /></a>
 </p>
 <!-- LATEST_PROJECTS:END -->
@@ -95,31 +95,31 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <!-- RECENT_PRS:START -->
 | | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 Merged | [Generate the stats card in this repo and hide non-public repos](https://github.com/SujanTheMagician/SujanTheMagician/pull/1) | [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) | 28 Dec 2026 |
-| 🟣 Merged | [fix: show 99999 as ₹1.0L instead of ₹100.0K](https://github.com/SujanTheMagician/Expense-Tracker/pull/1) | [SujanTheMagician/Expense-Tracker](https://github.com/SujanTheMagician/Expense-Tracker) | 28 Dec 2026 |
-| 🟣 Merged | [ci: run server tests, client lint and build on every PR](https://github.com/SujanTheMagician/Experience-Ledger/pull/6) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 28 Dec 2026 |
-| 🟣 Merged | [Feature newer projects, fix a dead link and company name](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2/pull/1) | [SujanTheMagician/Sujan-Anandh-Portfolio-v2](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2) | 28 Dec 2026 |
-| 🟢 Open | [vfs: fix data race when renaming a directory with files in use](https://github.com/rclone/rclone/pull/10708) | [rclone/rclone](https://github.com/rclone/rclone) | 22 Dec 2026 |
-| 🟣 Merged | [Rebuild the site: working menu, takeaway cart, table booking, a11y](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project/pull/1) | [SujanTheMagician/MPA-Cuisine-Wonders-Project](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project) | 06 Dec 2026 |
-| 🟣 Merged | [fix: proxy API through Netlify so ISPs blocking onrender.com can log …](https://github.com/SujanTheMagician/Experience-Ledger/pull/5) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 20 Nov 2026 |
-| 🟣 Merged | [fix: harden access control, close the review loop, and remove fake UI](https://github.com/SujanTheMagician/Experience-Ledger/pull/4) | [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) | 19 Nov 2026 |
+| 🟢 Open | [style: improve contrast, accessibility, and PDF print styling](https://github.com/SujanTheMagician/Resume-Builder/pull/2) | [SujanTheMagician/Resume-Builder](https://github.com/SujanTheMagician/Resume-Builder) | 30 Dec 2026 |
+| 🟢 Open | [style: improve contrast, tabular numerals, and accessibility](https://github.com/SujanTheMagician/Finance-dashboard/pull/2) | [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) | 30 Dec 2026 |
+| 🟢 Open | [style: polish UI/UX, accessibility, contrast, and glassmorphism](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2/pull/3) | [SujanTheMagician/Sujan-Anandh-Portfolio-v2](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2) | 30 Dec 2026 |
+| 🟣 Merged | [docs: align role alt text and repo link casing](https://github.com/SujanTheMagician/SujanTheMagician/pull/2) | [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) | 30 Dec 2026 |
+| 🟣 Merged | [chore: add MIT license, CI workflow, and update author metadata](https://github.com/SujanTheMagician/Resume-Builder/pull/1) | [SujanTheMagician/Resume-Builder](https://github.com/SujanTheMagician/Resume-Builder) | 30 Dec 2026 |
+| 🟢 Open | [chore: add MIT license and CI workflow](https://github.com/SujanTheMagician/Finance-dashboard/pull/1) | [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) | 30 Dec 2026 |
+| 🟢 Open | [chore: add MIT license and CI workflow](https://github.com/SujanTheMagician/StudyHub/pull/13) | [SujanTheMagician/StudyHub](https://github.com/SujanTheMagician/StudyHub) | 30 Dec 2026 |
+| 🟣 Merged | [chore: add MIT license and CI workflow](https://github.com/SujanTheMagician/codeviva/pull/1) | [SujanTheMagician/codeviva](https://github.com/SujanTheMagician/codeviva) | 30 Dec 2026 |
 <!-- RECENT_PRS:END -->
 
 ### Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-1. ⬆️ Pushed 1 commit to [SujanTheMagician/Sujan-Anandh-Portfolio-v2](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2) · <sub>28 Dec 2026</sub>
-2. ⬆️ Pushed 1 commit to [SujanTheMagician/codeviva](https://github.com/SujanTheMagician/codeviva) · <sub>28 Dec 2026</sub>
-3. ⬆️ Pushed 1 commit to [SujanTheMagician/Expense-Tracker](https://github.com/SujanTheMagician/Expense-Tracker) · <sub>28 Dec 2026</sub>
-4. 🔀 Merged PR [#6](https://github.com/SujanTheMagician/Experience-Ledger/pull/6) in [SujanTheMagician/Experience-Ledger](https://github.com/SujanTheMagician/Experience-Ledger) · <sub>28 Dec 2026</sub>
-5. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/Expense-Tracker/pull/1) in [SujanTheMagician/Expense-Tracker](https://github.com/SujanTheMagician/Expense-Tracker) · <sub>28 Dec 2026</sub>
-6. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/SujanTheMagician/pull/1) in [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>28 Dec 2026</sub>
-7. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2/pull/1) in [SujanTheMagician/Sujan-Anandh-Portfolio-v2](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2) · <sub>28 Dec 2026</sub>
-8. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/SujanTheMagician/pull/1) in [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>28 Dec 2026</sub>
+1. 🔀 Merged PR [#1](https://github.com/SujanTheMagician/codeviva/pull/1) in [SujanTheMagician/codeviva](https://github.com/SujanTheMagician/codeviva) · <sub>30 Dec 2026</sub>
+2. 🔀 Merged PR [#2](https://github.com/SujanTheMagician/SujanTheMagician/pull/2) in [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>30 Dec 2026</sub>
+3. 🔀 Opened PR [#2](https://github.com/SujanTheMagician/Resume-Builder/pull/2) in [SujanTheMagician/Resume-Builder](https://github.com/SujanTheMagician/Resume-Builder) · <sub>30 Dec 2026</sub>
+4. 🔀 Opened PR [#2](https://github.com/SujanTheMagician/Finance-dashboard/pull/2) in [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) · <sub>30 Dec 2026</sub>
+5. 🔀 Opened PR [#3](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2/pull/3) in [SujanTheMagician/Sujan-Anandh-Portfolio-v2](https://github.com/SujanTheMagician/Sujan-Anandh-Portfolio-v2) · <sub>30 Dec 2026</sub>
+6. 🔀 Opened PR [#2](https://github.com/SujanTheMagician/SujanTheMagician/pull/2) in [SujanTheMagician/SujanTheMagician](https://github.com/SujanTheMagician/SujanTheMagician) · <sub>30 Dec 2026</sub>
+7. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/Resume-Builder/pull/1) in [SujanTheMagician/Resume-Builder](https://github.com/SujanTheMagician/Resume-Builder) · <sub>30 Dec 2026</sub>
+8. 🔀 Opened PR [#1](https://github.com/SujanTheMagician/Finance-dashboard/pull/1) in [SujanTheMagician/Finance-dashboard](https://github.com/SujanTheMagician/Finance-dashboard) · <sub>30 Dec 2026</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 <!-- LAST_UPDATED:START -->
-<p align="right"><sub>🤖 Auto-updated 29 Dec 2026, 19:57 UTC</sub></p>
+<p align="right"><sub>🤖 Auto-updated 30 Dec 2026, 06:58 UTC</sub></p>
 <!-- LAST_UPDATED:END -->
 
 <picture>
