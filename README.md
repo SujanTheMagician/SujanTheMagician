@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SujanTheMagician/SujanTheMagician/main/assets/hero-mobile.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Sujan Anandh — Software Developer Intern at ATIUM Sports" />
+  <img src="assets/hero.svg" width="100%" alt="Sujan Anandh — Frontend Developer Intern at ATIUM Sports" />
 </picture>
 </p>
 
@@ -60,7 +60,7 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 
 <p align="center">
   <a href="https://ai-project-builder-jade.vercel.app"><img src="assets/project-ai-project-builder.svg" width="380" alt="ProjectAI" /></a>
-  <a href="https://github.com/SujanTheMagician/experience-ledger"><img src="assets/project-experience-ledger.svg" width="380" alt="Experience Ledger" /></a>
+  <a href="https://github.com/SujanTheMagician/Experience-Ledger"><img src="assets/project-experience-ledger.svg" width="380" alt="Experience Ledger" /></a>
   <a href="https://github.com/SujanTheMagician/StudyHub"><img src="assets/project-studyhub.svg" width="380" alt="StudyHub" /></a>
   <a href="https://github.com/SujanTheMagician/Finance-dashboard"><img src="assets/project-finance-dashboard.svg" width="380" alt="FinanceOS" /></a>
   <a href="https://github.com/SujanTheMagician/Resume-Builder"><img src="assets/project-resume-builder.svg" width="380" alt="ResumeForge" /></a>
