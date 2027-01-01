@@ -72,12 +72,12 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <!-- Auto-updated by .github/workflows/update-readme.yml: my most recently updated public repos. -->
 <!-- LATEST_PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/SujanTheMagician/Finance-dashboard"><img src="assets/auto/latest-1.svg" width="380" alt="Finance-dashboard" /></a>
-  <a href="https://github.com/SujanTheMagician/StudyHub"><img src="assets/auto/latest-2.svg" width="380" alt="StudyHub" /></a>
+  <a href="https://github.com/SujanTheMagician/ManoBoT"><img src="assets/auto/latest-1.svg" width="380" alt="ManoBoT" /></a>
+  <a href="https://github.com/SujanTheMagician/Finance-dashboard"><img src="assets/auto/latest-2.svg" width="380" alt="Finance-dashboard" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project"><img src="assets/auto/latest-3.svg" width="380" alt="MPA-Cuisine-Wonders-Project" /></a>
-  <a href="https://github.com/SujanTheMagician/Squad92-Website"><img src="assets/auto/latest-4.svg" width="380" alt="Squad92-Website" /></a>
+  <a href="https://github.com/SujanTheMagician/StudyHub"><img src="assets/auto/latest-3.svg" width="380" alt="StudyHub" /></a>
+  <a href="https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project"><img src="assets/auto/latest-4.svg" width="380" alt="MPA-Cuisine-Wonders-Project" /></a>
 </p>
 <!-- LATEST_PROJECTS:END -->
 
@@ -127,7 +127,7 @@ I'm a frontend developer intern at **ATIUM Sports** (Scermlind Healthcare Innova
 <!-- RECENT_ACTIVITY:END -->
 
 <!-- LAST_UPDATED:START -->
-<p align="right"><sub>🤖 Auto-updated 31 Dec 2026, 20:55 UTC · Refreshes every 2 hours</sub></p>
+<p align="right"><sub>🤖 Auto-updated 01 Jan 2027, 21:20 UTC · Refreshes every 2 hours</sub></p>
 <!-- LAST_UPDATED:END -->
 
 <picture>
